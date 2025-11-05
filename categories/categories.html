@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Категории — Shveiny Market KZ</title>
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<a href="../index.html" class="back-left">← Назад</a>
+<header class="top">
+  <div class="brand">
+    <img src="../images/logo.svg" alt="logo" class="logo">
+    <div class="title">Shveiny Market KZ</div>
+  </div>
+</header>
+
+<main class="container">
+  
+  <h1>Категории</h1>
+  <div id="categories-grid" class="grid"></div>
+</main>
+
+<div id="cart-button" class="floating cart-btn" aria-label="Корзина">
+  <span id="cart-count">0</span> 🛒
+</div>
+<button id="back-to-top" class="floating up-btn" title="Наверх">⬆️</button>
+<aside id="mini-cart" class="mini-cart hidden" aria-hidden="true">
+  <div class="mini-cart-header"><strong>Корзина</strong><button id="close-cart">✕</button></div>
+  <div id="cart-items" class="cart-items"></div>
+  <div class="mini-cart-footer">
+    <div class="total">Итого: <span id="cart-total">0</span> ₸</div>
+    <div class="mini-actions">
+      <button id="clear-cart" class="btn">🗑 Очистить корзину</button>
+      <button id="checkout" class="btn primary">📦 Оформить заказ</button>
+    </div>
+  </div>
+</aside>
+
+<script src="../js/script.js" type="module"></script>
+</body>
+</html>

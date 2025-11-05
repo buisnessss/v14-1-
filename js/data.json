@@ -1,0 +1,113 @@
+{
+  "categories": [
+    {
+      "id": "nitki",
+      "name": "Нитки",
+      "desc": "Нитки для шитья: разной плотности",
+      "img": "images/cat-nitki.svg",
+      "page": "nitki.html"
+    },
+    {
+      "id": "zamki",
+      "name": "Замки",
+      "desc": "Молнии и замки по метрам",
+      "img": "images/cat-zamki.svg",
+      "page": "zamki.html"
+    },
+    {
+      "id": "pugovitsy",
+      "name": "Пуговицы",
+      "desc": "Пуговицы разных размеров и форм",
+      "img": "images/cat-pugovitsy.svg",
+      "page": "pugovitsy.html"
+    },
+    {
+      "id": "furnitura",
+      "name": "Фурнитура",
+      "desc": "Фурнитура для одежды и сумок",
+      "img": "images/cat-furnitura.svg",
+      "page": "furnitura.html"
+    },
+    {
+      "id": "prochee",
+      "name": "Прочее",
+      "desc": "Разное: иглы, липучки и т.д.",
+      "img": "images/cat-prochee.svg",
+      "page": "prochee.html"
+    }
+  ],
+  "products": [
+    {
+      "id": "n1",
+      "category": "nitki",
+      "name": "Нитки Polyester 100m",
+      "price": 450,
+      "unit": "шт",
+      "colors": [
+        "Белый",
+        "Чёрный",
+        "Красный"
+      ],
+      "img": "images/nitki-1.svg"
+    },
+    {
+      "id": "n2",
+      "category": "nitki",
+      "name": "Нитки Cotton 50m",
+      "price": 380,
+      "unit": "шт",
+      "colors": [
+        "Белый",
+        "Бежевый"
+      ],
+      "img": "images/nitki-2.svg"
+    },
+    {
+      "id": "z1",
+      "category": "zamki",
+      "name": "Замок-молния (1 м)",
+      "price": 900,
+      "unit": "м",
+      "colors": [
+        "Чёрный",
+        "Серебро"
+      ],
+      "img": "images/zamok-1.svg"
+    },
+    {
+      "id": "p1",
+      "category": "pugovitsy",
+      "name": "Пуговица пластик",
+      "price": 60,
+      "unit": "шт",
+      "colors": [
+        "Белый",
+        "Чёрный"
+      ],
+      "img": "images/pugovitsy-1.svg"
+    },
+    {
+      "id": "f1",
+      "category": "furnitura",
+      "name": "Ременная пряжка",
+      "price": 1200,
+      "unit": "шт",
+      "colors": [
+        "Золото",
+        "Серебро"
+      ],
+      "img": "images/furnitura-1.svg"
+    },
+    {
+      "id": "o1",
+      "category": "prochee",
+      "name": "Игла набор 10 шт",
+      "price": 250,
+      "unit": "шт",
+      "colors": [
+        "Металл"
+      ],
+      "img": "images/prochee-1.svg"
+    }
+  ]
+}

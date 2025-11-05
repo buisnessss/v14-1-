@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shveiny Market KZ</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <img src="images/logo.svg" alt="logo" class="logo">
+    <div class="title">Shveiny Market KZ</div>
+  </div>
+</header>
+
+<main class="hero">
+  <h1 class="hero-title">Добро пожаловать в Shveiny Market KZ</h1>
+  <a class="btn primary" id="view-categories" href="categories/categories.html">Смотреть ассортимент</a>
+
+  <div class="info-card">
+    <div>📍 Рынок Алаш · Тамерлановское шоссе, 198/34</div>
+    <div>🕒 пн–вс: 09:00–18:00</div>
+  </div>
+
+  <div class="socials">
+    <a id="wa" class="social wa" title="WhatsApp">WA</a>
+    <a id="ig" class="social ig" title="Instagram">IG</a>
+    <a id="tt" class="social tt" title="TikTok">TT</a>
+    <a id="gis" class="social gis" title="2GIS">2GIS</a>
+  </div>
+</main>
+
+<!-- Floating cart -->
+<div id="cart-button" class="floating cart-btn" aria-label="Корзина">
+  <span id="cart-count">0</span> 🛒
+</div>
+
+<!-- Floating up button -->
+<button id="back-to-top" class="floating up-btn" title="Наверх">⬆️</button>
+
+<!-- Back button (left) -->
+
+
+<!-- Mini cart panel -->
+<aside id="mini-cart" class="mini-cart hidden" aria-hidden="true">
+  <div class="mini-cart-header"><strong>Корзина</strong><button id="close-cart">✕</button></div>
+  <div id="cart-items" class="cart-items"></div>
+  <div class="mini-cart-footer">
+    <div class="total">Итого: <span id="cart-total">0</span> ₸</div>
+    <div class="mini-actions">
+      <button id="clear-cart" class="btn">🗑 Очистить корзину</button>
+      <button id="checkout" class="btn primary">📦 Оформить заказ</button>
+    </div>
+  </div>
+</aside>
+
+<script src="js/script.js" type="module"></script>
+</body>
+</html>
